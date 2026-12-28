@@ -1,1 +1,3 @@
-# manavkakkar.github.io
+# Manav Kakkar
+
+Personal website: https://hellomanavkakkar.github.io/
